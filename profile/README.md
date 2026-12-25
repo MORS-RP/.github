@@ -1,6 +1,6 @@
 [![MORS — Measurable Open Roleplay Standard. Merge the walrus winks over a glass of cranberry mors.](./mors-header.svg)](https://mors-rp.org/)
 
-**MORS is an open standard for AI roleplay.** We’re building it so you can switch apps without rewriting your lorebooks and prompt presets, and see exactly what reaches the model on each turn.
+**MORS is an open file standard for AI roleplay.** We’re building it so you can switch apps without rewriting your lorebooks and prompt presets, and see exactly what reaches the model on each turn.
 
 [**MORS in two minutes**](https://docs.mors-rp.org/guides/start-here/) · [**Check a file in your browser**](https://docs.mors-rp.org/check/) · [**Read the docs**](https://docs.mors-rp.org/)
 

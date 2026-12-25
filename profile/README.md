@@ -2,7 +2,7 @@
 
 **MORS is an open file standard for AI roleplay.** We’re building it so you can switch apps without rewriting your lorebooks and prompt presets, and see exactly what reaches the model on each turn.
 
-[**MORS in two minutes**](https://docs.mors-rp.org/guides/start-here/) · [**Check a file in your browser**](https://docs.mors-rp.org/check/) · [**Read the docs**](https://docs.mors-rp.org/)
+[**MORS in two minutes**](https://docs.mors-rp.org/guides/start-here/) · [**Check a file in your browser**](https://docs.mors-rp.org/check/) · [**Read the docs**](https://docs.mors-rp.org/) · [**Join our Discord**](https://discord.gg/Ac4GGcUmqR)
 
 ## Where did the miller’s secret go?
 
